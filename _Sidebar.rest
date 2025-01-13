@@ -1,0 +1,41 @@
+.. raw:: html
+
+    <div style="display: flex;">
+        <div style="flex: 1; padding-right: 20px;">
+            <h1>OVIA: A Tailored Studio Lab of Design 🎨✨</h1>
+            <p>Welcome to <strong>OVIA</strong>! As a forward-thinking design lab, OVIA is devoted to crafting unique, groundbreaking content and technologies that reflect the true essence of our clients' values...</p>
+            <h2>Core Values 💡</h2>
+            <ul>
+                <li><strong>Ordo (Order)</strong>: We embrace innovation at every turn...</li>
+                <li><strong>Valentia (Valor)</strong>: We are committed to the highest standards...</li>
+                <li><strong>Intelligentia (Intelligence)</strong>: We seamlessly incorporate advanced technologies...</li>
+                <li><strong>Artificialis (Artificial)</strong>: We harness the power of artificial intelligence...</li>
+            </ul>
+            <h2>Specialties 🔍</h2>
+            <p>OVIA specializes in the following high-demand areas:</p>
+            <ul>
+                <li><strong>Machine Learning Engineering</strong>: Developing algorithms...</li>
+                <li><strong>Artificial Intelligence</strong>: Creating intelligent systems...</li>
+                <!-- More items -->
+            </ul>
+            <h2>Getting Started 🚀</h2>
+            <p>To view the OVIA website, simply visit: <a href="https://oviainc.github.io/thewebsite/">OVIA Website</a></p>
+            <!-- More content here -->
+        </div>
+        
+        <div style="width: 250px; background-color: #f7f7f7; padding: 20px; border-left: 2px solid #ddd;">
+            <h3>Contact 📧</h3>
+            <p>For inquiries, please reach out to us at:</p>
+            <ul>
+                <li>Email: <a href="mailto:info@ovia.com">info@ovia.com</a></li>
+                <li>Phone: +1 123 456 7890</li>
+                <!-- More contact info -->
+            </ul>
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="https://oviainc.github.io/thewebsite/">OVIA Website</a></li>
+                <li><a href="https://github.com/OVIA-Inc">GitHub</a></li>
+                <!-- More links -->
+            </ul>
+        </div>
+    </div>
