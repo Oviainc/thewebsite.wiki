@@ -25,17 +25,7 @@
         
         <div style="width: 250px; background-color: #f7f7f7; padding: 20px; border-left: 2px solid #ddd;">
             <h3>Contact 📧</h3>
-            <p>For inquiries, please reach out to us at:</p>
-            <ul>
-                <li>Email: <a href="mailto:info@ovia.com">info@ovia.com</a></li>
-                <li>Phone: +1 123 456 7890</li>
-                <!-- More contact info -->
-            </ul>
-            <h3>Quick Links</h3>
-            <ul>
-                <li><a href="https://oviainc.github.io/thewebsite/">OVIA Website</a></li>
-                <li><a href="https://github.com/OVIA-Inc">GitHub</a></li>
-                <!-- More links -->
-            </ul>
-        </div>
+            <p>For inquiries get in touch</p>
+            
+            
     </div>
